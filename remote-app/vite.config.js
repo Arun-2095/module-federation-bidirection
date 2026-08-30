@@ -18,6 +18,7 @@ export default defineConfig({
       // Intentionally empty. We register the host remote at runtime instead
       // of declaring it here at build time.
       shareStrategy: "loaded-first",
+      dts: false,
       remotes: {
         host_app: {
           entry: "http://localhost:5000/remoteEntry.js",

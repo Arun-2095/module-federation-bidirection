@@ -19,6 +19,7 @@ export default defineConfig({
       // Intentionally empty. We register remote_app at runtime instead of
       // declaring it here at build time.
       remotes: {},
+      dts: false,
       shared: {
         react: { singleton: true, requiredVersion: false },
         "react-dom": { singleton: true, requiredVersion: false },
@@ -26,6 +27,7 @@ export default defineConfig({
       },
     }),
   ],
+
   build: {
     target: "chrome89",
     minify: false,
